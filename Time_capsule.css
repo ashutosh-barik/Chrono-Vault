@@ -1,0 +1,370 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg,#e4d9ff, #c9e6ff);
+}
+.navbar {
+    display: flex;
+    width: 1272px;
+    height: 100px;
+    align-items: center;
+    background:  linear-gradient(135deg,#e4d9ff, #c9e6ff);
+    padding: 15px 30px;
+}
+.navbar #logo {
+    border-radius: 50%;
+    margin-left: 90px;
+     animation-name: slideleft;
+    animation-duration: 2s;
+}
+@keyframes slideleft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.navbar .name {
+    
+    font-size: 25px;
+    font-weight: bold;
+    margin-left: 1px;
+    background:  linear-gradient(135deg,rgb(58, 58, 181),rgb(202, 72, 202));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+     animation-name: slideleft;
+    animation-duration: 2s;
+}
+.contain {
+    text-align: center;
+    margin-top: 50px;
+    animation-name: slideup;
+    animation-duration: 1.5s;
+}
+@keyframes slideup {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.contain #lym{
+    font-size: 70px;
+    background:  linear-gradient(135deg,rgb(77, 77, 206),rgb(231, 93, 231));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+.contain #ftf{
+    font-size: 70px;
+    color: #000000;
+    margin-top: -20px;
+    font-weight: 700;
+}
+.contain #parag{
+    font-size: 25px;
+    color: #333333;
+    margin-top: 5px;
+    font-weight: 350;
+}
+
+.btn{
+    text-align: center;
+    margin-top: 40px;
+    animation-name: slideup;
+    animation-duration: 2s;
+}
+@keyframes slideup {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn #Gets, .btn #Joinc{
+    background: linear-gradient(135deg,rgb(58, 58, 181),rgb(202, 72, 202));
+    color: white;
+    font-size: 25px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: 0.3s ease;
+    font-weight: 400;
+}
+.btn #Joinc:hover{
+    transform: scale(1.1);
+    box-shadow: 1px 1px 15px rgb(184, 61, 241);
+}
+.btn #Gets:hover{
+    transform: scale(1.1);
+     box-shadow: 1px 1px 15px rgb(184, 61, 241);
+     
+}
+#hiw{
+    text-align: center;
+    margin-top: 80px;
+    font-size: 40px;
+    font-weight: 700;
+     animation-name: slideup;
+    animation-duration: 2.2s;
+}
+
+.number{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 80px;
+    margin-bottom: 10%;
+     animation-name: slideup;
+    animation-duration: 2s;
+}
+
+.number .num1{
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    text-align: center;
+    background:  linear-gradient(135deg,rgb(77, 77, 206),rgb(231, 93, 231));
+    font-weight: 50;
+    font-size: 13px;
+    padding-top: 7px;
+    margin-left: 40%;
+    margin-bottom: 8%;
+}
+.number .box1, .number .h1{
+    text-align: center;
+}
+.number .box1 #des1{
+    color: #4b5563;
+    margin-top: 10px;
+}
+.number #crea{
+    color: #1f2937;
+}
+
+.number .num2{
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    text-align: center;
+    background:  linear-gradient(135deg,rgb(77, 77, 206),rgb(231, 93, 231));
+    font-weight: 50;
+    font-size: 13px;
+    padding-top: 7px;
+    margin-left: 40%;
+    margin-bottom: 8%;
+}
+.number .box2, .number .h1{
+    text-align: center;
+}
+.number .box2 #des2{
+    color: #4b5563;
+    margin-top: 10px;
+}
+.number #sec{
+    color: #1f2937;
+}
+
+.number .num3{
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    text-align: center;
+    background:  linear-gradient(135deg,rgb(77, 77, 206),rgb(231, 93, 231));
+    font-weight: 50;
+    font-size: 13px;
+    padding-top: 7px;
+    margin-left: 40%;
+    margin-bottom: 8%;
+}
+.number .box3, .number .h1{
+    text-align: center;
+}
+.number .box3 #des3{
+    color: #4b5563;
+    margin-top: 10px;
+}
+.number #wait{
+    color: #1f2937;
+}
+
+
+.number .num4{
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    text-align: center;
+    background:  linear-gradient(135deg,rgb(77, 77, 206),rgb(231, 93, 231));
+    font-weight: 50;
+    font-size: 13px;
+    padding-top: 7px;
+    margin-left: 40%;
+    margin-bottom: 8%;
+}
+.number .box4, .number .h1{
+    text-align: center;
+}
+.number .box4 #des4{
+    color: #4b5563;
+    margin-top: 10px;
+}
+.number #reveal{
+    color: #1f2937;
+}
+
+
+
+
+/* =========================
+   Responsive Media Queries
+   ========================= */
+
+/* Large laptops and desktops */
+@media (min-width: 1200px) {
+  .navbar {
+    width: 100%;
+    padding: 20px 60px;
+  }
+
+  .contain #lym,
+  .contain #ftf {
+    font-size: 80px;
+  }
+
+  .contain #parag {
+    font-size: 28px;
+  }
+
+  .number {
+    gap: 100px;
+  }
+}
+
+/* Small laptops and tablets */
+@media (max-width: 1024px) {
+  .navbar {
+    width: 100%;
+    height: auto;
+    padding: 15px 30px;
+    justify-content: space-between;
+  }
+
+  .navbar #logo {
+    margin-left: 0;
+    height: 50px;
+    width: 50px;
+  }
+
+  .contain #lym,
+  .contain #ftf {
+    font-size: 55px;
+  }
+
+  .contain #parag {
+    font-size: 22px;
+    padding: 0 20px;
+  }
+
+  .number {
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+}
+
+/* Android tablets & medium devices */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .navbar .name {
+    margin-left: 0;
+    margin-top: 10px;
+    font-size: 22px;
+  }
+
+  .contain #lym,
+  .contain #ftf {
+    font-size: 40px;
+  }
+
+  .contain #parag {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .btn #Gets,
+  .btn #Joinc {
+    font-size: 20px;
+    padding: 12px 20px;
+    margin: 10px 0;
+    display: block;
+    width: 80%;
+    max-width: 300px;
+  }
+
+  .number {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .number .num1,
+  .number .num2,
+  .number .num3,
+  .number .num4 {
+    margin-left: 0;
+  }
+}
+
+/* Extra small Android phones */
+@media (max-width: 480px) {
+  .contain #lym,
+  .contain #ftf {
+    font-size: 28px;
+  }
+
+  .contain #parag {
+    font-size: 16px;
+  }
+
+  #hiw {
+    font-size: 26px;
+  }
+
+  .btn #Gets,
+  .btn #Joinc {
+    font-size: 16px;
+    padding: 10px 15px;
+  }
+}

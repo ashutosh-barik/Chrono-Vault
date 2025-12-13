@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open Time Capsule</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            width: 380px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .icon {
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin: 0;
+            margin-bottom: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .warning-box {
+            background: rgba(255, 255, 255, 0.25);
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(45deg, #ff4b2b, #ff416c);
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            color: #fff;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 15px;
+            color: #eee;
+            text-decoration: none;
+        }
+
+        .support-link {
+            margin-top: 10px;
+            color: #00ff9d;
+            font-size: 14px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">🕒</div>
+        <h2>Open Time Capsule</h2>
+
+        <div class="warning-box">
+            ⚠️ If Capsule ID & Passcode is invalid, enter manually.<br>
+            🔍 NOTE: Find correct difference between 'O' and '0' (zero).
+        </div>
+
+        <input type="text" id="capsuleId" placeholder="Enter capsule ID" />
+        <input type="text" id="passcode" placeholder="Enter passcode (if required)" />
+
+        <button onclick="unlockCapsule()">Unlock Capsule</button>
+
+        <a href="getstarted.html" class="back-link">← Back to Home</a>
+        <a href="#" class="support-link">💬 Need Help? Join Support</a>
+    </div>
+
+    <script>
+        function unlockCapsule() {
+            const id = document.getElementById('capsuleId').value.trim();
+            const pass = document.getElementById('passcode').value.trim();
+
+            if (!id) {
+                alert('Please enter Capsule ID');
+                return;
+            }
+
+            alert('Capsule Unlocked (Demo)');
+        }
+    </script>
+</body>
+</html>

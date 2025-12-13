@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Time Capsule</title>
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <a href="getstarted.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</a>
+
+        <div class="card">
+             <div class="alert-warning">
+                <i class="fa-solid fa-triangle-exclamation"></i> Capsule auto-expires in 24 hours once opened
+            </div>
+
+            <h1 class="form-title">Create Time Capsule</h1>
+            <div class="header-actions">
+                <button class="btn-drafts"><i class="fa-regular fa-folder"></i> Drafts (0)</button>
+                <button class="btn-save-draft"><i class="fa-regular fa-floppy-disk"></i> Save Draft</button>
+            </div>
+            <p class="subtitle">Lock your message for the future</p>
+
+            <form action="#">
+                <div class="form-group">
+                    <label for="capsule-title">Capsule Title *</label>
+                    <input type="text" id="capsule-title" placeholder="Give your time capsule a title" required>
+                </div>
+
+                <div class="form-group">
+                    <div class="label-row">
+                        <label for="message">Message *</label>
+                        <div class="message-actions">
+                            <button type="button" class="btn-enhance"><i class="fa-solid fa-wand-magic-sparkles"></i> Enhance</button>
+                            <button type="button" class="btn-summarize"><i class="fa-solid fa-list-ul"></i> Summarize</button>
+                        </div>
+                    </div>
+                    <textarea id="message" placeholder="Write your message to the future..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Attachments (optional)</label>
+                    <div class="upload-area">
+                        <i class="fa-solid fa-arrow-up-from-bracket upload-icon"></i>
+                        <p class="upload-text">Drop files here or click to upload</p>
+                        <p class="upload-hint">Images, videos, audio, documents (max 50MB each, 10 files total)</p>
+                        <input type="file" id="file-upload" multiple hidden>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col-half">
+                        <label for="unlock-date">Unlock Date *</label>
+                        <div class="input-icon-wrapper">
+                            <input type="date" id="unlock-date" required>
+                            </div>
+                    </div>
+                    <div class="form-group col-half">
+                        <label for="unlock-time">Unlock Time *</label>
+                        <div class="input-icon-wrapper">
+                            <input type="time" id="unlock-time" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="passcode">Custom Passcode (optional)</label>
+                    <input type="text" id="passcode" placeholder="Leave empty for auto-generated passcode">
+                    <p class="help-text">A secure passcode will be generated if you leave this empty</p>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="public-capsule">
+                    <div class="checkbox-label-content">
+                        <label for="public-capsule" class="checkbox-title">Make this capsule public</label>
+                        <p class="checkbox-description">Public capsules can be discovered, liked, and commented on by others</p>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-create">
+                    <i class="fa-regular fa-calendar-plus"></i> Create Time Capsule
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
